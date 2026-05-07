@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portada - Proyecto Final</title>
+    <style>
+        :root {
+            --primary: #58cc02;
+            --secondary: #1cb0f6;
+            --dark: #3c3c3c;
+        }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            border: 2px solid #e5e5e5;
+        }
+        .materia {
+            color: var(--secondary);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        h1 {
+            color: var(--dark);
+            font-size: 2.5rem;
+            margin: 10px 0;
+        }
+        .equipo {
+            background: #f7f7f7;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 25px 0;
+        }
+        .equipo h3 { margin-top: 0; color: var(--dark); }
+        .equipo p { margin: 5px 0; color: #666; font-weight: 500; }
+
+        .btn-start {
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            padding: 18px 40px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 20px;
+            border-bottom: 6px solid #46a302;
+            transition: all 0.1s;
+        }
+        .btn-start:hover {
+            background: #61e002;
+        }
+        .btn-start:active {
+            transform: translateY(4px);
+            border-bottom: 2px solid #46a302;
+        }
+        .unach-logo {
+            font-weight: bold;
+            color: #003d7c; /* Azul UNACH */
+            margin-top: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <span class="materia">PROGRAMACION EN DISTRIBUIDA Y EN PARALELA-TALLER DE DESARROLLO 2</span>
+        <h1>PROYECTO FINAL: SOFTLINGO</h1>
+        
+        <div class="equipo">
+            <h3>👥 Equipo de Trabajo</h3>
+            <p>Edwin Emmanuel Gomez Sanchez</p>
+            <p>Josmar Samuel Perez Fernandez</p>
+            <p>Carlos Eduardo Gomez Lescieur</p>
+            <p>Jesus Roberto Cautiño Jimenez</p>           
+        </div>
+
+        <a href="index.html" class="btn-start">INICIAR JUEGO</a>
+
+        <span class="unach-logo">Benermerita Universidad Autónoma de Chiapas</span>
+    </div>
+
+</body>
+</html>

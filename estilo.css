@@ -1,0 +1,84 @@
+:root {
+    --primary: #58cc02;
+    --text: #3c3c3c;
+    --bg: #f0f2f5;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.game-container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 0 #ddd;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.progress-container {
+    background: #e5e5e5;
+    height: 12px;
+    width: 50%;
+    border-radius: 10px;
+}
+
+#progress {
+    background: var(--primary);
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+.options-grid {
+    display: grid;
+    gap: 10px;
+}
+
+.option-btn {
+    padding: 15px;
+    border: 2px solid #e5e5e5;
+    border-bottom: 4px solid #e5e5e5;
+    border-radius: 12px;
+    background: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.correct { background-color: #d7ffb8; border-color: #58cc02; }
+.incorrect { background-color: #ffdfe0; border-color: #ff4b4b; }
+/* Ocultar ventanas emergentes al inicio */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 100;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 30px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}

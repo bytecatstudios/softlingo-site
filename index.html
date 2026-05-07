@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arch-Master - Juego</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div style="text-align: left; margin-bottom: 10px;">
+            <a href="inicio.html" style="text-decoration:none; color:#bbb; font-size:14px; font-weight:bold;">← Salir al Menú</a>
+        </div>
+
+        <div class="header">
+            <div id="lives">❤️ 5</div>
+            <div class="progress-container">
+                <div id="progress"></div>
+            </div>
+            <div id="coins">💰 0</div>
+        </div>
+
+        <h2 id="question-text">Cargando pregunta...</h2>
+        <div id="options" class="options-grid"></div>
+        
+        <button class="shop-trigger" onclick="abrirTienda()" style="margin-top:20px;">🛒 Abrir Tienda</button>
+    </div>
+
+    <div id="tienda-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="cerrarTienda()">&times;</span>
+            <h2>🏪 Tienda de Arquitectura</h2>
+            <p>Gasta tus 💰 para seguir aprendiendo</p>
+            
+            <div class="item">
+                <p>❤️ <strong>Paquete de Vida</strong><br><small>Recupera 1 corazón</small></p>
+                <button onclick="comprarVida()">50 💰</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="results-modal" class="modal">
+        <div class="modal-content">
+            <h2>🏆 ¡Nivel Completado!</h2>
+            <hr>
+            <p>Precisión Total: <span id="res-accuracy">0</span>%</p>
+            <p>Monedas Ganadas: <span id="res-coins">0</span> 💰</p>
+            <br>
+            <button class="start-btn" onclick="location.reload()" style="width:100%;">Jugar de Nuevo</button>
+            <a href="inicio.html" style="display:block; margin-top:15px; color:#1cb0f6; text-decoration:none; font-weight:bold;">Volver a la Portada</a>
+        </div>
+    </div>
+
+    <script src="logica.js"></script>
+</body>
+</html>
